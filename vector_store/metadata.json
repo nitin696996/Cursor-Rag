@@ -1,0 +1,738 @@
+[
+  {
+    "chunk_id": 0,
+    "text": "# Getting Started with Cursor\n\n**Document ID:** CUR-001\n**Category:** Getting Started\n**Audience:** Beginners, non-technical users, PMs, designers, junior developers\n**Source:** Official Cursor Documentation\n**Purpose:** Explain what Cursor is and how a new user can begin using it.\n\n---\n\n## 1. What is Cursor?\n\nCursor is an AI-powered code editor and coding agent designed to help users understand, build, modify, debug, and review software.\n\nUnlike a traditional code editor, Cursor includes AI capabilities directly inside the development workflow. Its documentation describes Cursor as a coding agent that can understand a codebase, plan and build features, fix bugs, review changes, and work with tools used in software development.\n\nThe important distinction for a beginner is:",
+    "metadata": {
+      "title": "Cursor Overview and Getting Started",
+      "category": "Getting Started",
+      "source_url": "https://cursor.com/docs",
+      "last_updated": "2026-08-30",
+      "filename": "cursor.md"
+    }
+  },
+  {
+    "chunk_id": 1,
+    "text": "The important distinction for a beginner is:\n\n**A traditional editor primarily helps you write and manage code. Cursor adds AI-assisted capabilities that can help you understand and change that code.**\n\nCursor can therefore be used for both small tasks, such as improving text or making a small UI change, and larger tasks that involve multiple files.\n\n**Source:** Cursor Documentation — Overview.\n\n---\n\n## 2. Do I need to know how to code to use Cursor?\n\nCursor is designed around natural-language interaction with AI, so users can describe what they want in ordinary language.\n\nHowever, not knowing how to code does not remove the need for judgment. AI-generated changes should still be reviewed and verified, especially when the change affects important functionality.",
+    "metadata": {
+      "title": "Cursor Overview and Getting Started",
+      "category": "Getting Started",
+      "source_url": "https://cursor.com/docs",
+      "last_updated": "2026-08-30",
+      "filename": "cursor.md"
+    }
+  },
+  {
+    "chunk_id": 2,
+    "text": "Cursor's own quickstart recommends beginning with relatively low-risk tasks and reviewing the resulting changes.\n\nFor a beginner, a useful mental model is:\n\n> **You can communicate the goal in natural language, while Cursor helps translate that goal into changes to the software.**\n\nBut the user remains responsible for deciding whether the resulting change is correct.\n\n**Source:** Cursor Documentation — Quickstart.\n\n---\n\n## 3. Installing and opening Cursor\n\nThe first step is to install Cursor and open it.\n\nOnce Cursor is open, the user can work with an existing project or start working on a new project.\n\nFor an existing codebase, the important first step is to open the project so Cursor can work with its files and structure.",
+    "metadata": {
+      "title": "Cursor Overview and Getting Started",
+      "category": "Getting Started",
+      "source_url": "https://cursor.com/docs",
+      "last_updated": "2026-08-30",
+      "filename": "cursor.md"
+    }
+  },
+  {
+    "chunk_id": 3,
+    "text": "A beginner should not immediately ask Cursor to make a large change.\n\nA better first interaction is to ask Cursor to explain the project.\n\nExamples:\n\n* \"Explain what this project does.\"\n* \"Where is the main application entry point?\"\n* \"Explain the folder structure.\"\n* \"Where is the authentication logic?\"\n* \"How does the frontend communicate with the backend?\"\n\nThese questions help the user understand the project before making changes.\n\n---\n\n## 4. Understanding an existing codebase\n\nOne of Cursor's important capabilities is helping users understand an unfamiliar repository.\n\nInstead of manually opening every file, users can ask Cursor questions about the project.\n\nFor example:\n\n> \"Give me an overview of this application and explain the major components.\"",
+    "metadata": {
+      "title": "Cursor Overview and Getting Started",
+      "category": "Getting Started",
+      "source_url": "https://cursor.com/docs",
+      "last_updated": "2026-08-30",
+      "filename": "cursor.md"
+    }
+  },
+  {
+    "chunk_id": 4,
+    "text": "For example:\n\n> \"Give me an overview of this application and explain the major components.\"\n\nCursor can search the codebase and identify relevant files and information.\n\nThis is particularly useful for people joining an existing project.\n\nA product manager could use this to understand where a particular feature lives without manually reading the entire repository.\n\nA developer could use it to quickly identify the files involved in a bug or feature.\n\n---\n\n## 5. Making your first change\n\nCursor's quickstart recommends beginning with a relatively low-risk task.\n\nExamples include:\n\n* Improving copywriting\n* Making a small UI change\n* Changing a simple component\n* Fixing a small issue\n\nA useful prompt describes the **desired outcome**, rather than prescribing every implementation detail.",
+    "metadata": {
+      "title": "Cursor Overview and Getting Started",
+      "category": "Getting Started",
+      "source_url": "https://cursor.com/docs",
+      "last_updated": "2026-08-30",
+      "filename": "cursor.md"
+    }
+  },
+  {
+    "chunk_id": 5,
+    "text": "A useful prompt describes the **desired outcome**, rather than prescribing every implementation detail.\n\nFor example:\n\n> \"Change the homepage headline to make it clearer for first-time users.\"\n\nThis gives Cursor a goal.\n\nIf the user already knows exactly what needs to change, they can describe the expected result directly.\n\n---\n\n## 6. Reviewing changes\n\nAfter Cursor makes changes, users should review them.\n\nCursor provides a diff view showing changes made by the agent.\n\nA diff allows the user to see:\n\n* Which files changed\n* What lines were added\n* What lines were removed\n* What code was modified\n\nReviewing the diff is important because AI-generated changes can be incorrect, incomplete, or different from what the user intended.",
+    "metadata": {
+      "title": "Cursor Overview and Getting Started",
+      "category": "Getting Started",
+      "source_url": "https://cursor.com/docs",
+      "last_updated": "2026-08-30",
+      "filename": "cursor.md"
+    }
+  },
+  {
+    "chunk_id": 6,
+    "text": "Cursor's quickstart recommends reviewing the diff and asking Cursor to run the checks already used by the project, such as tests, type checking, linting, or a local build.\n\n**Important principle:**\n\n> **Generating code is not the same as verifying code.**\n\n---\n\n## 7. What is Tab?\n\nCursor includes AI-assisted code completion through Tab.\n\nTab can provide suggestions while the user is editing code.\n\nFor a beginner, Tab can be thought of as an AI-powered autocomplete system.\n\nThe distinction between Tab and Agent is important:\n\n* **Tab:** helps with inline code completion.\n* **Agent:** can work on larger tasks, search files, edit files, and use tools.\n\nRules also do not affect Cursor Tab in the same way they affect Agent.\n\n---\n\n## 8. What is Chat?",
+    "metadata": {
+      "title": "Cursor Overview and Getting Started",
+      "category": "Getting Started",
+      "source_url": "https://cursor.com/docs",
+      "last_updated": "2026-08-30",
+      "filename": "cursor.md"
+    }
+  },
+  {
+    "chunk_id": 7,
+    "text": "Rules also do not affect Cursor Tab in the same way they affect Agent.\n\n---\n\n## 8. What is Chat?\n\nChat allows the user to interact with Cursor's AI using natural language.\n\nA user can ask questions about:\n\n* Code\n* Files\n* Architecture\n* Errors\n* Features\n* Implementation approaches\n\nFor example:\n\n> \"Explain this function.\"\n\nor:\n\n> \"Why is this API request failing?\"\n\nChat becomes particularly useful when combined with context from the user's project.\n\n---\n\n## 9. What is Agent?\n\nAgent is Cursor's AI assistant for completing more complex coding tasks.\n\nAccording to the official documentation, Agent can search a codebase, edit files, run terminal commands, use web capabilities, and perform other tool-based actions.\n\nThe important beginner distinction is:",
+    "metadata": {
+      "title": "Cursor Overview and Getting Started",
+      "category": "Getting Started",
+      "source_url": "https://cursor.com/docs",
+      "last_updated": "2026-08-30",
+      "filename": "cursor.md"
+    }
+  },
+  {
+    "chunk_id": 8,
+    "text": "The important beginner distinction is:\n\n> **Chat can explain things; Agent can also take actions within the development workflow.**\n\nAgent is therefore suitable for tasks such as:\n\n> \"Add a login page to this application.\"\n\nor:\n\n> \"Find why the tests are failing and fix the problem.\"\n\nAgent determines which files and tools are relevant to the task.\n\n**Source:** Cursor Agent Overview.\n\n---\n\n## 10. What is Plan Mode?\n\nPlan Mode is intended for larger or more complicated tasks.\n\nInstead of immediately changing code, Agent:\n\n1. Asks clarifying questions.\n2. Researches the codebase.\n3. Creates an implementation plan.\n4. Lets the user review or edit the plan.\n5. Builds the plan after approval.\n\nPlan Mode is useful when:",
+    "metadata": {
+      "title": "Cursor Overview and Getting Started",
+      "category": "Getting Started",
+      "source_url": "https://cursor.com/docs",
+      "last_updated": "2026-08-30",
+      "filename": "cursor.md"
+    }
+  },
+  {
+    "chunk_id": 9,
+    "text": "Plan Mode is useful when:\n\n* A task touches multiple files.\n* There are several possible approaches.\n* Requirements are unclear.\n* Architectural decisions need review.\n* The user wants to understand the proposed approach before implementation.\n\nFor a small change, Plan Mode may be unnecessary.\n\nFor a large feature, planning first can make the workflow easier to review.\n\n**Source:** Cursor Plan Mode documentation.\n\n---\n\n## 11. A beginner's recommended workflow\n\nA simple workflow is:\n\n### Step 1 — Understand\n\nAsk Cursor:\n\n> \"Explain this project to me.\"\n\n### Step 2 — Locate\n\nAsk:\n\n> \"Which files are relevant to the feature I want to change?\"\n\n### Step 3 — Plan\n\nFor a larger change, use Plan Mode.\n\n### Step 4 — Implement\n\nLet Agent make the proposed changes.\n\n### Step 5 — Review",
+    "metadata": {
+      "title": "Cursor Overview and Getting Started",
+      "category": "Getting Started",
+      "source_url": "https://cursor.com/docs",
+      "last_updated": "2026-08-30",
+      "filename": "cursor.md"
+    }
+  },
+  {
+    "chunk_id": 10,
+    "text": "For a larger change, use Plan Mode.\n\n### Step 4 — Implement\n\nLet Agent make the proposed changes.\n\n### Step 5 — Review\n\nInspect the diff.\n\n### Step 6 — Verify\n\nRun tests, linting, type checking, or the project's normal validation process.\n\n### Step 7 — Iterate\n\nIf something is wrong, explain the observed problem to Cursor rather than blindly accepting the result.\n\n---\n\n## 12. Common beginner mistakes\n\n### Mistake 1: Giving vague instructions\n\nBad:\n\n> \"Make my app better.\"\n\nBetter:\n\n> \"On the homepage, make the pricing section easier to understand for first-time visitors.\"\n\n### Mistake 2: Asking for a huge change immediately\n\nLarge tasks can involve many files and decisions.\n\nFor complicated work, planning first is often more appropriate.",
+    "metadata": {
+      "title": "Cursor Overview and Getting Started",
+      "category": "Getting Started",
+      "source_url": "https://cursor.com/docs",
+      "last_updated": "2026-08-30",
+      "filename": "cursor.md"
+    }
+  },
+  {
+    "chunk_id": 11,
+    "text": "Large tasks can involve many files and decisions.\n\nFor complicated work, planning first is often more appropriate.\n\n### Mistake 3: Accepting changes without reviewing them\n\nAlways inspect important changes.\n\n### Mistake 4: Treating AI output as automatically correct\n\nCursor can make mistakes. Generated code needs verification.\n\n### Mistake 5: Not giving enough context\n\nIf Cursor does not have the information needed to understand the task, explicitly provide relevant context.\n\n---\n\n## 13. Important terminology\n\n**Codebase:** The collection of source code and related project files that make up a software project.\n\n**Agent:** Cursor's AI assistant capable of performing multi-step coding tasks using tools.\n\n**Prompt:** The instruction or request given to the AI.",
+    "metadata": {
+      "title": "Cursor Overview and Getting Started",
+      "category": "Getting Started",
+      "source_url": "https://cursor.com/docs",
+      "last_updated": "2026-08-30",
+      "filename": "cursor.md"
+    }
+  },
+  {
+    "chunk_id": 12,
+    "text": "**Prompt:** The instruction or request given to the AI.\n\n**Diff:** A representation of changes between versions of files.\n\n**Plan Mode:** A workflow where Cursor researches the project and creates a plan before implementing a larger change.\n\n**Terminal:** A command-line interface through which commands can be executed.\n\n**Rule:** Persistent instructions that guide Agent's behavior.\n\n---\n\n## 14. Key takeaway\n\nA beginner should think about Cursor as:\n\n> **An AI development assistant that can understand a project, answer questions about it, plan changes, modify files, use development tools, and help verify the result.**\n\nThe safest workflow is not:\n\n> Ask → Accept.\n\nIt is:\n\n> **Understand → Ask → Review → Verify.**",
+    "metadata": {
+      "title": "Cursor Overview and Getting Started",
+      "category": "Getting Started",
+      "source_url": "https://cursor.com/docs",
+      "last_updated": "2026-08-30",
+      "filename": "cursor.md"
+    }
+  },
+  {
+    "chunk_id": 13,
+    "text": "Understanding Cursor AI: Agent, Ask, Plan & Debug\n\n**Document ID:** CUR-002\n**Category:** AI / Agent\n**Audience:** Beginners, PMs, designers, developers\n**Source:** Official Cursor Documentation\n**Purpose:** Explain Cursor's main AI interaction modes and when they are useful.\n\n---\n\n## 1. What is Cursor Agent?\n\nCursor Agent is an AI assistant designed to perform coding tasks inside Cursor.\n\nAgent combines three major components:\n\n1. **Instructions** — guidance that determines how the agent should behave.\n2. **Tools** — capabilities such as searching files, reading files, editing files, running terminal commands, and using other supported tools.\n3. **Model** — the AI model selected for the task.\n\nAgent coordinates these components to work on a user's request.",
+    "metadata": {
+      "title": "Cursor Agent",
+      "category": "Agent",
+      "source_url": "https://cursor.com/docs/agent/overview",
+      "last_updated": "2026-08-30",
+      "filename": "cursoragent.md"
+    }
+  },
+  {
+    "chunk_id": 14,
+    "text": "Agent coordinates these components to work on a user's request.\n\nThis means Agent is more than a simple text chatbot.\n\nFor example, if the user says:\n\n> \"Find the login bug and fix it.\"\n\nAgent may need to:\n\n1. Search the repository.\n2. Find authentication-related files.\n3. Read relevant code.\n4. Identify a possible problem.\n5. Edit files.\n6. Run commands or tests.\n7. Inspect the result.\n\nThe exact actions depend on the task and available tools.\n\n**Source:** Cursor Agent Overview.\n\n---\n\n## 2. What can Agent do?\n\nCursor's documentation describes tools available to Agent for tasks including:",
+    "metadata": {
+      "title": "Cursor Agent",
+      "category": "Agent",
+      "source_url": "https://cursor.com/docs/agent/overview",
+      "last_updated": "2026-08-30",
+      "filename": "cursoragent.md"
+    }
+  },
+  {
+    "chunk_id": 15,
+    "text": "---\n\n## 2. What can Agent do?\n\nCursor's documentation describes tools available to Agent for tasks including:\n\n* Searching files and folders\n* Reading files\n* Editing files\n* Running shell commands\n* Searching the web\n* Using browser capabilities\n* Fetching rules\n* Asking clarifying questions\n* Working with images\n* Creating checkpoints\n\nThe important concept is that Agent uses tools to interact with the development environment rather than simply generating a text response.\n\n---\n\n## 3. Agent and model are not the same thing\n\nA common beginner misconception is:\n\n> \"Cursor Agent is the AI model.\"\n\nAgent is better understood as the **workflow/orchestration layer** that uses a model together with instructions and tools.\n\nThe model provides the AI reasoning and generation capability.",
+    "metadata": {
+      "title": "Cursor Agent",
+      "category": "Agent",
+      "source_url": "https://cursor.com/docs/agent/overview",
+      "last_updated": "2026-08-30",
+      "filename": "cursoragent.md"
+    }
+  },
+  {
+    "chunk_id": 16,
+    "text": "The model provides the AI reasoning and generation capability.\n\nAgent provides the environment in which that model can perform tasks using available tools.\n\nA useful analogy is:\n\n> **Model = brain\n> Agent = worker using the brain plus tools\n> Tools = hands and instruments**\n\nThis analogy is only conceptual; the actual system architecture is more complex.\n\n---\n\n## 4. Agent mode\n\nAgent mode is intended for tasks where Cursor needs to take actions.\n\nAccording to Cursor's documentation, Agent can:\n\n* Search the codebase.\n* Edit multiple files.\n* Run terminal commands.\n* Fix errors.\n* Build features.\n* Refactor code.\n* Write tests.\n\nFor example:\n\n> \"Add dark mode to this application.\"\n\nThis could require changes to multiple files.",
+    "metadata": {
+      "title": "Cursor Agent",
+      "category": "Agent",
+      "source_url": "https://cursor.com/docs/agent/overview",
+      "last_updated": "2026-08-30",
+      "filename": "cursoragent.md"
+    }
+  },
+  {
+    "chunk_id": 17,
+    "text": "For example:\n\n> \"Add dark mode to this application.\"\n\nThis could require changes to multiple files.\n\nAgent can determine which files need to be inspected and modified.\n\n---\n\n## 5. Ask mode\n\nAsk mode is intended for situations where the user wants information or explanations without asking the AI to make changes.\n\nExamples:\n\n> \"Where is authentication implemented?\"\n\n> \"Explain how this API works.\"\n\n> \"Which file handles the checkout flow?\"\n\nThe key distinction is:\n\n> **Ask is primarily for understanding and answering questions; Agent is for taking action on tasks.**\n\nWhen a user wants to investigate something before changing it, Ask can be a useful starting point.\n\n---\n\n## 6. Plan Mode\n\nPlan Mode is designed for larger tasks where planning before implementation is useful.",
+    "metadata": {
+      "title": "Cursor Agent",
+      "category": "Agent",
+      "source_url": "https://cursor.com/docs/agent/overview",
+      "last_updated": "2026-08-30",
+      "filename": "cursoragent.md"
+    }
+  },
+  {
+    "chunk_id": 18,
+    "text": "---\n\n## 6. Plan Mode\n\nPlan Mode is designed for larger tasks where planning before implementation is useful.\n\nWhen Plan Mode is used, Agent:\n\n1. Asks clarifying questions.\n2. Researches the codebase.\n3. Determines relevant files and components.\n4. Creates a detailed implementation plan.\n5. Allows the user to review or edit the plan.\n6. Waits for the user to initiate implementation.\n\nThis creates a separation between:\n\n> **\"What should we build?\"**\n\nand:\n\n> **\"Now build it.\"**\n\n---\n\n## 7. When should you use Plan Mode?\n\nPlan Mode is particularly useful when:\n\n* A feature touches many files.\n* Requirements are unclear.\n* There are multiple possible implementation approaches.\n* The task involves architectural decisions.\n* The user wants to review the approach before code is changed.",
+    "metadata": {
+      "title": "Cursor Agent",
+      "category": "Agent",
+      "source_url": "https://cursor.com/docs/agent/overview",
+      "last_updated": "2026-08-30",
+      "filename": "cursoragent.md"
+    }
+  },
+  {
+    "chunk_id": 19,
+    "text": "For example:\n\n> \"Add subscription billing to this application.\"\n\nThis could affect:\n\n* Database models\n* Backend APIs\n* Authentication\n* Payment integration\n* Frontend UI\n* Webhooks\n* Tests\n\nPlanning first helps expose the scope before implementation.\n\n---\n\n## 8. When should you use Agent directly?\n\nAgent mode is appropriate when the task is already clear and relatively straightforward.\n\nExamples:\n\n> \"Fix the typo on the homepage.\"\n\n> \"Rename this function throughout the project.\"\n\n> \"Add validation to this form.\"\n\n> \"Fix this failing test.\"\n\nFor repetitive or well-defined tasks, jumping directly into Agent can be faster.\n\n---\n\n## 9. Debug Mode\n\nDebug Mode is intended for difficult bugs where runtime evidence is useful.\n\nThe purpose is not simply to ask:\n\n> \"Why is this broken?\"",
+    "metadata": {
+      "title": "Cursor Agent",
+      "category": "Agent",
+      "source_url": "https://cursor.com/docs/agent/overview",
+      "last_updated": "2026-08-30",
+      "filename": "cursoragent.md"
+    }
+  },
+  {
+    "chunk_id": 20,
+    "text": "The purpose is not simply to ask:\n\n> \"Why is this broken?\"\n\nIt is to help investigate the actual behavior of an application.\n\nDebugging can involve:\n\n* Reproducing the problem.\n* Gathering runtime information.\n* Inspecting errors.\n* Narrowing down the cause.\n* Making a fix.\n* Verifying the result.\n\nThe official Cursor documentation recommends Debug for bugs that are difficult to reproduce or understand.\n\nA useful distinction is:\n\n**Agent:** general-purpose implementation and coding tasks.\n\n**Debug:** difficult bugs requiring investigation.\n\n**Plan:** planning larger changes before implementation.\n\n**Ask:** questions and exploration without requesting changes.\n\n---\n\n## 10. How to write better Agent prompts\n\nA good Agent prompt should communicate:\n\n### Goal\n\nWhat should happen?",
+    "metadata": {
+      "title": "Cursor Agent",
+      "category": "Agent",
+      "source_url": "https://cursor.com/docs/agent/overview",
+      "last_updated": "2026-08-30",
+      "filename": "cursoragent.md"
+    }
+  },
+  {
+    "chunk_id": 21,
+    "text": "---\n\n## 10. How to write better Agent prompts\n\nA good Agent prompt should communicate:\n\n### Goal\n\nWhat should happen?\n\n### Context\n\nWhat part of the project is relevant?\n\n### Constraints\n\nWhat must not change?\n\n### Expected result\n\nHow will you know the task is complete?\n\nFor example:\n\n> \"Add a password-reset flow to the existing authentication system. Reuse the current email service and authentication patterns. Do not change the existing login flow. Add tests for successful reset and expired reset links.\"\n\nThis is significantly more useful than:\n\n> \"Add password reset.\"\n\n---\n\n## 11. Why context matters\n\nAI cannot automatically know every fact about a project.\n\nThe quality of an Agent task depends partly on whether it can access the relevant project information.",
+    "metadata": {
+      "title": "Cursor Agent",
+      "category": "Agent",
+      "source_url": "https://cursor.com/docs/agent/overview",
+      "last_updated": "2026-08-30",
+      "filename": "cursoragent.md"
+    }
+  },
+  {
+    "chunk_id": 22,
+    "text": "The quality of an Agent task depends partly on whether it can access the relevant project information.\n\nCursor provides tools for searching and reading files, and users can also provide additional context.\n\nIf the task concerns a specific component, identify it.\n\nFor example:\n\n> \"Update the checkout button in the component responsible for the payment page.\"\n\nThis gives the agent a clearer starting point.\n\n---\n\n## 12. Agent can ask questions\n\nAgent can ask clarifying questions when it needs information before proceeding.\n\nThis is important because software requirements are often ambiguous.\n\nFor example, suppose the user asks:\n\n> \"Add notifications.\"\n\nAgent may need to know:",
+    "metadata": {
+      "title": "Cursor Agent",
+      "category": "Agent",
+      "source_url": "https://cursor.com/docs/agent/overview",
+      "last_updated": "2026-08-30",
+      "filename": "cursoragent.md"
+    }
+  },
+  {
+    "chunk_id": 23,
+    "text": "For example, suppose the user asks:\n\n> \"Add notifications.\"\n\nAgent may need to know:\n\n* Email, push, or in-app?\n* Which users receive them?\n* What events trigger them?\n* Should users be able to disable them?\n\nRather than guessing, an agent may ask for clarification.\n\n---\n\n## 13. Agent checkpoints\n\nCursor Agent automatically creates checkpoints before significant changes during an Agent session.\n\nCheckpoints allow the user to preview the state of modified files at that point and restore a previous state if Agent takes the wrong approach.\n\nThis provides a safety mechanism during AI-assisted editing.\n\nA checkpoint should not be interpreted as a replacement for version control.\n\n---\n\n## 14. Reviewing Agent output\n\nEven when Agent completes a task successfully, users should review the result.",
+    "metadata": {
+      "title": "Cursor Agent",
+      "category": "Agent",
+      "source_url": "https://cursor.com/docs/agent/overview",
+      "last_updated": "2026-08-30",
+      "filename": "cursoragent.md"
+    }
+  },
+  {
+    "chunk_id": 24,
+    "text": "---\n\n## 14. Reviewing Agent output\n\nEven when Agent completes a task successfully, users should review the result.\n\nReview should include:\n\n* Diff inspection\n* Functional testing\n* Existing tests\n* Type checking\n* Linting\n* Manual verification where appropriate\n\nThe exact checks depend on the project.\n\nA successful Agent response does not prove that the software is correct.\n\n---\n\n## 15. A practical decision framework\n\nUse this simple decision tree:\n\n### \"I want to understand something.\"\n\n→ **Ask**\n\n### \"I know exactly what change I want.\"\n\n→ **Agent**\n\n### \"This is a large feature and I want to think through the approach.\"\n\n→ **Plan**\n\n### \"This is a difficult bug.\"\n\n→ **Debug**\n\nThis is one of the most useful mental models for a beginner.\n\n---\n\n## 16. Example: Building a feature",
+    "metadata": {
+      "title": "Cursor Agent",
+      "category": "Agent",
+      "source_url": "https://cursor.com/docs/agent/overview",
+      "last_updated": "2026-08-30",
+      "filename": "cursoragent.md"
+    }
+  },
+  {
+    "chunk_id": 25,
+    "text": "→ **Debug**\n\nThis is one of the most useful mental models for a beginner.\n\n---\n\n## 16. Example: Building a feature\n\nSuppose a PM says:\n\n> \"We need a referral system.\"\n\nA poor workflow is:\n\n> Immediately ask Agent to build it.\n\nA better workflow is:\n\n### Step 1 — Ask\n\n> \"How is user authentication and account data structured?\"\n\n### Step 2 — Plan\n\n> \"Create a plan for implementing a referral system using the existing architecture.\"\n\n### Step 3 — Review\n\nCheck the proposed files and approach.\n\n### Step 4 — Agent\n\nAsk Agent to implement the approved plan.\n\n### Step 5 — Verify\n\nReview changes and run the project's checks.\n\nThis separates **discovery, planning, implementation, and verification**.\n\n---\n\n## 17. Common misconceptions\n\n### \"Agent understands my entire project automatically.\"",
+    "metadata": {
+      "title": "Cursor Agent",
+      "category": "Agent",
+      "source_url": "https://cursor.com/docs/agent/overview",
+      "last_updated": "2026-08-30",
+      "filename": "cursoragent.md"
+    }
+  },
+  {
+    "chunk_id": 26,
+    "text": "---\n\n## 17. Common misconceptions\n\n### \"Agent understands my entire project automatically.\"\n\nNot necessarily. Agent uses available tools and context to find relevant information.\n\n### \"If Agent says it's finished, the feature is definitely correct.\"\n\nNo. The user should review and verify changes.\n\n### \"Ask and Agent are basically identical.\"\n\nNo. Their intended workflows differ.\n\n### \"Plan Mode writes all the code.\"\n\nPlan Mode focuses on creating a plan before implementation.\n\n### \"A bigger prompt is always better.\"\n\nNo. A clear, specific prompt is generally more useful than an unnecessarily long one.\n\n---\n\n## 18. Key takeaway\n\nCursor's AI experience can be understood as several workflows:\n\n> **Ask → understand**\n\n> **Plan → decide how to implement**\n\n> **Agent → implement**",
+    "metadata": {
+      "title": "Cursor Agent",
+      "category": "Agent",
+      "source_url": "https://cursor.com/docs/agent/overview",
+      "last_updated": "2026-08-30",
+      "filename": "cursoragent.md"
+    }
+  },
+  {
+    "chunk_id": 27,
+    "text": "> **Ask → understand**\n\n> **Plan → decide how to implement**\n\n> **Agent → implement**\n\n> **Debug → investigate difficult problems**\n\nA strong workflow often combines them rather than relying on one mode for everything.",
+    "metadata": {
+      "title": "Cursor Agent",
+      "category": "Agent",
+      "source_url": "https://cursor.com/docs/agent/overview",
+      "last_updated": "2026-08-30",
+      "filename": "cursoragent.md"
+    }
+  },
+  {
+    "chunk_id": 28,
+    "text": "# Context, @ Symbols, Rules & Customization in Cursor\n\n**Document ID:** CUR-003\n**Category:** Context / Customization\n**Audience:** Beginners, PMs, designers, developers\n**Source:** Official Cursor Documentation\n**Purpose:** Explain how users provide information and persistent instructions to Cursor.\n\n---\n\n## 1. What does \"context\" mean?\n\nIn an AI coding environment, context is the information available to the model when it generates a response or performs a task.\n\nContext can include information such as:\n\n* User instructions\n* Relevant source code\n* Files\n* Project structure\n* Rules\n* Tool results\n* Other information retrieved during the task\n\nContext matters because an AI cannot make an accurate decision about information it does not have access to.\n\nFor example, asking:",
+    "metadata": {
+      "title": "Cursor Context and Rules",
+      "category": "Context and Rules",
+      "source_url": "https://docs.cursor.com/context/rules",
+      "last_updated": "2026-08-30",
+      "filename": "cursorcontext.md"
+    }
+  },
+  {
+    "chunk_id": 29,
+    "text": "For example, asking:\n\n> \"Fix the authentication bug.\"\n\nis less informative than:\n\n> \"The login request returns a 401 after password reset. Investigate the authentication flow and identify the relevant files.\"\n\nThe second request provides more information about the problem.\n\n---\n\n## 2. Why does context matter?\n\nConsider a project containing:\n\n```text\nfrontend/\nbackend/\ndatabase/\ntests/\ndocs/\n```\n\nIf you ask:\n\n> \"Change the button.\"\n\nCursor may need additional information.\n\nWhich button?\n\nWhich page?\n\nWhat behavior?\n\nWhat design system?\n\nWhat files?\n\nThe user can provide more context through the conversation and Cursor's context mechanisms.\n\nGood context reduces unnecessary searching and helps the model understand what the user actually means.\n\n---\n\n## 3. @ Symbols",
+    "metadata": {
+      "title": "Cursor Context and Rules",
+      "category": "Context and Rules",
+      "source_url": "https://docs.cursor.com/context/rules",
+      "last_updated": "2026-08-30",
+      "filename": "cursorcontext.md"
+    }
+  },
+  {
+    "chunk_id": 30,
+    "text": "---\n\n## 3. @ Symbols\n\nCursor provides @-symbol functionality for referencing context.\n\nUsers can use @ mentions to point Cursor toward relevant information.\n\nDepending on the available context type, this can help reference:\n\n* Files\n* Folders\n* Code\n* Documentation\n* Other supported project context\n\nThe purpose is simple:\n\n> **Instead of describing everything manually, point Cursor toward the relevant information.**\n\nFor example:\n\n> \"Review @login.ts and explain why authentication can fail.\"\n\nThis is more precise than:\n\n> \"Look through my project and find something related to login.\"\n\n---\n\n## 4. Context and retrieval\n\nA useful mental model is:\n\n> **The user provides a question → Cursor determines or receives relevant context → the AI generates an answer or performs an action.**",
+    "metadata": {
+      "title": "Cursor Context and Rules",
+      "category": "Context and Rules",
+      "source_url": "https://docs.cursor.com/context/rules",
+      "last_updated": "2026-08-30",
+      "filename": "cursorcontext.md"
+    }
+  },
+  {
+    "chunk_id": 31,
+    "text": "This resembles a retrieval process because the system needs relevant information before making a useful response.\n\nFor a large repository, searching the entire project blindly for every request would be inefficient.\n\nCursor therefore provides mechanisms for finding and supplying relevant project information.\n\n---\n\n## 5. What are Cursor Rules?\n\nRules are persistent instructions that guide Agent.\n\nA normal prompt might say:\n\n> \"Use TypeScript for this task.\"\n\nA rule can make a preference persistent so the user does not have to repeat it every time.\n\nExamples:\n\n> \"Use TypeScript for new files.\"\n\n> \"Prefer functional React components.\"\n\n> \"Keep components under 200 lines.\"\n\n> \"Use the repository pattern for database access.\"\n\nRules can therefore encode:",
+    "metadata": {
+      "title": "Cursor Context and Rules",
+      "category": "Context and Rules",
+      "source_url": "https://docs.cursor.com/context/rules",
+      "last_updated": "2026-08-30",
+      "filename": "cursorcontext.md"
+    }
+  },
+  {
+    "chunk_id": 32,
+    "text": "> \"Keep components under 200 lines.\"\n\n> \"Use the repository pattern for database access.\"\n\nRules can therefore encode:\n\n* Coding conventions\n* Project architecture\n* Team preferences\n* Workflows\n* Formatting requirements\n* Other persistent instructions\n\nCursor describes Rules as system-level instructions for Agent.\n\n---\n\n## 6. Why use Rules?\n\nWithout rules, a user may repeatedly tell the AI the same thing.\n\nFor example:\n\n> \"Use TypeScript.\"\n\n> \"Use TypeScript.\"\n\n> \"Remember that we use TypeScript.\"\n\nA project rule can encode that preference once.\n\nThe benefit is consistency.\n\nRules can also be shared with a development team when they are stored in the project and version-controlled.\n\n---\n\n## 7. Project Rules\n\nProject Rules are stored in:\n\n```text\n.cursor/rules/\n```",
+    "metadata": {
+      "title": "Cursor Context and Rules",
+      "category": "Context and Rules",
+      "source_url": "https://docs.cursor.com/context/rules",
+      "last_updated": "2026-08-30",
+      "filename": "cursorcontext.md"
+    }
+  },
+  {
+    "chunk_id": 33,
+    "text": "---\n\n## 7. Project Rules\n\nProject Rules are stored in:\n\n```text\n.cursor/rules/\n```\n\nThey are version-controlled with the project.\n\nThis makes them useful for team-level coding conventions.\n\nFor example:\n\n```text\n.cursor/\n└── rules/\n    ├── frontend.mdc\n    ├── backend.mdc\n    └── testing.mdc\n```\n\nA frontend rule might specify:\n\n* Use TypeScript.\n* Follow existing component patterns.\n* Use the project's styling approach.\n\nA backend rule might specify:\n\n* Follow the existing API structure.\n* Use the repository pattern.\n* Add tests for new endpoints.\n\n---\n\n## 8. Different ways Project Rules can apply\n\nCursor supports several application behaviors for project rules.\n\n### Always Apply\n\nThe rule is included in every relevant Agent conversation.",
+    "metadata": {
+      "title": "Cursor Context and Rules",
+      "category": "Context and Rules",
+      "source_url": "https://docs.cursor.com/context/rules",
+      "last_updated": "2026-08-30",
+      "filename": "cursorcontext.md"
+    }
+  },
+  {
+    "chunk_id": 34,
+    "text": "### Always Apply\n\nThe rule is included in every relevant Agent conversation.\n\nUse this for instructions that should consistently apply.\n\n### Apply Intelligently\n\nAgent determines whether the rule is relevant based on its description.\n\nThis is useful when a rule applies only to certain types of work.\n\n### Apply to Specific Files\n\nA rule can be associated with file patterns.\n\nFor example, a frontend rule could apply to:\n\n```text\n*.tsx\n```\n\n### Apply Manually\n\nThe user can explicitly reference the rule in chat.\n\nThese different mechanisms allow rules to be scoped rather than applying every instruction everywhere.\n\n**Source:** Cursor Rules documentation.\n\n---\n\n## 9. User Rules\n\nUser Rules are global preferences.\n\nThey apply across projects rather than being tied to one specific repository.",
+    "metadata": {
+      "title": "Cursor Context and Rules",
+      "category": "Context and Rules",
+      "source_url": "https://docs.cursor.com/context/rules",
+      "last_updated": "2026-08-30",
+      "filename": "cursorcontext.md"
+    }
+  },
+  {
+    "chunk_id": 35,
+    "text": "User Rules are global preferences.\n\nThey apply across projects rather than being tied to one specific repository.\n\nExamples include communication preferences such as:\n\n> \"Reply concisely.\"\n\nor coding preferences that the user wants to use across projects.\n\nUser Rules are configured through Cursor's customization/settings experience.\n\nAn important distinction:\n\n> **Project Rules belong to a project. User Rules represent global preferences.**\n\n---\n\n## 10. Team Rules\n\nCursor also supports Team Rules for teams using supported team or enterprise functionality.\n\nTeam rules allow organizations to define instructions centrally for team members.\n\nThis can help standardize workflows and coding practices.",
+    "metadata": {
+      "title": "Cursor Context and Rules",
+      "category": "Context and Rules",
+      "source_url": "https://docs.cursor.com/context/rules",
+      "last_updated": "2026-08-30",
+      "filename": "cursorcontext.md"
+    }
+  },
+  {
+    "chunk_id": 36,
+    "text": "This can help standardize workflows and coding practices.\n\nThe exact availability of team functionality depends on the Cursor plan and organization setup.\n\n---\n\n## 11. AGENTS.md\n\nCursor also supports `AGENTS.md` as a markdown-based way of providing agent instructions.\n\nA project can contain an `AGENTS.md` file with instructions such as:\n\n```markdown\n# Project instructions\n\n- Use TypeScript for new files.\n- Follow the repository pattern for data access.\n- Add tests for new API endpoints.\n```\n\nThis provides a simpler alternative to more structured `.cursor/rules` configurations.\n\nNested `AGENTS.md` files can also provide instructions for more specific parts of a project.\n\n---\n\n## 12. Rules vs prompts\n\nA useful distinction:\n\n### Prompt",
+    "metadata": {
+      "title": "Cursor Context and Rules",
+      "category": "Context and Rules",
+      "source_url": "https://docs.cursor.com/context/rules",
+      "last_updated": "2026-08-30",
+      "filename": "cursorcontext.md"
+    }
+  },
+  {
+    "chunk_id": 37,
+    "text": "---\n\n## 12. Rules vs prompts\n\nA useful distinction:\n\n### Prompt\n\nA prompt gives instructions for a particular interaction.\n\nExample:\n\n> \"Use TypeScript for this component.\"\n\n### Rule\n\nA rule provides reusable instructions intended to persist across relevant Agent interactions.\n\nExample:\n\n> \"All new frontend components must use TypeScript.\"\n\nSo:\n\n> **Prompt = instruction for this interaction**\n\n> **Rule = reusable instruction for future Agent work**\n\n---\n\n## 13. Rules do not mean the AI has permanent memory\n\nRules provide persistent instructions by including their contents in the model's context when applicable.\n\nThey should not be confused with the model permanently learning new knowledge.\n\nFor example, if a rule says:\n\n> \"Use Tailwind CSS.\"",
+    "metadata": {
+      "title": "Cursor Context and Rules",
+      "category": "Context and Rules",
+      "source_url": "https://docs.cursor.com/context/rules",
+      "last_updated": "2026-08-30",
+      "filename": "cursorcontext.md"
+    }
+  },
+  {
+    "chunk_id": 38,
+    "text": "For example, if a rule says:\n\n> \"Use Tailwind CSS.\"\n\nthat does not train the AI to permanently know your preference.\n\nInstead, the instruction is supplied to the Agent when the rule applies.\n\n---\n\n## 14. Writing effective rules\n\nGood rules should be:\n\n### Specific\n\nBad:\n\n> \"Write good code.\"\n\nBetter:\n\n> \"Use TypeScript for all new frontend files.\"\n\n### Actionable\n\nBad:\n\n> \"Make the application maintainable.\"\n\nBetter:\n\n> \"Keep API handlers thin and place business logic in the service layer.\"\n\n### Focused\n\nAvoid putting every possible instruction into one huge rule.\n\nCursor's documentation recommends keeping rules focused and splitting large rules into smaller files.\n\n### Relevant\n\nOnly add a rule when it represents a real recurring requirement.\n\n---\n\n## 15. Example: Product team's rules",
+    "metadata": {
+      "title": "Cursor Context and Rules",
+      "category": "Context and Rules",
+      "source_url": "https://docs.cursor.com/context/rules",
+      "last_updated": "2026-08-30",
+      "filename": "cursorcontext.md"
+    }
+  },
+  {
+    "chunk_id": 39,
+    "text": "Only add a rule when it represents a real recurring requirement.\n\n---\n\n## 15. Example: Product team's rules\n\nImagine a startup has these requirements:\n\n```text\nFrontend:\n- TypeScript\n- React\n- Existing component patterns\n\nBackend:\n- FastAPI\n- Service layer\n- Automated tests\n\nDatabase:\n- PostgreSQL\n- Existing migration system\n```\n\nInstead of repeatedly explaining these requirements to Agent, the team can encode appropriate project instructions.\n\nNow a developer can ask:\n\n> \"Add a user profile page.\"\n\nAgent has persistent project guidance available when relevant.\n\n---\n\n## 16. What are Skills?\n\nCursor also provides Skills as part of its customization system.\n\nSkills are designed to package reusable capabilities or workflows for Agent.\n\nThis differs conceptually from a simple rule:",
+    "metadata": {
+      "title": "Cursor Context and Rules",
+      "category": "Context and Rules",
+      "source_url": "https://docs.cursor.com/context/rules",
+      "last_updated": "2026-08-30",
+      "filename": "cursorcontext.md"
+    }
+  },
+  {
+    "chunk_id": 40,
+    "text": "This differs conceptually from a simple rule:\n\n> **Rule = instructions**\n\n> **Skill = reusable capability/workflow**\n\nThe exact implementation and available Skills can evolve as Cursor's customization system changes.\n\n---\n\n## 17. What are Plugins?\n\nCursor's customization system also includes plugins.\n\nPlugins can package capabilities for particular workflows and can work alongside other customization mechanisms such as Skills and MCP.\n\nThe Customize area brings several of these mechanisms together.\n\nUsers can manage customization at different scopes depending on their setup.\n\n---\n\n## 18. Context management for beginners\n\nA beginner does not need to understand every internal detail of context.\n\nA useful rule is:",
+    "metadata": {
+      "title": "Cursor Context and Rules",
+      "category": "Context and Rules",
+      "source_url": "https://docs.cursor.com/context/rules",
+      "last_updated": "2026-08-30",
+      "filename": "cursorcontext.md"
+    }
+  },
+  {
+    "chunk_id": 41,
+    "text": "A beginner does not need to understand every internal detail of context.\n\nA useful rule is:\n\n> **Give Cursor the information it needs, but avoid overwhelming it with irrelevant information.**\n\nFor a specific task:\n\n1. Explain the desired outcome.\n2. Identify relevant files if you know them.\n3. Mention important constraints.\n4. Let Cursor search for additional information.\n5. Review what it proposes.\n\nFor example:\n\n> \"Update the checkout button in the payment page. Keep the existing design system and don't change payment logic.\"\n\nThis gives the AI:\n\n* The target\n* The constraint\n* The desired outcome\n\n---\n\n## 19. Common mistakes\n\n### Mistake 1: Confusing context with memory\n\nContext is information available to the model for a task. It is not necessarily permanent memory.",
+    "metadata": {
+      "title": "Cursor Context and Rules",
+      "category": "Context and Rules",
+      "source_url": "https://docs.cursor.com/context/rules",
+      "last_updated": "2026-08-30",
+      "filename": "cursorcontext.md"
+    }
+  },
+  {
+    "chunk_id": 42,
+    "text": "Context is information available to the model for a task. It is not necessarily permanent memory.\n\n### Mistake 2: Creating huge rules\n\nLarge, unfocused rules can become difficult to maintain.\n\n### Mistake 3: Making every rule always apply\n\nSome instructions are relevant only to specific files or tasks.\n\n### Mistake 4: Giving contradictory instructions\n\nIf different instructions conflict, the resulting behavior may not match expectations.\n\n### Mistake 5: Assuming @-mentioning solves everything\n\nContext references help the AI access relevant information, but the user still needs to communicate the desired outcome clearly.\n\n---\n\n## 20. Key takeaway\n\nThink of Cursor customization as layers:\n\n```text\nPrompt\n   ↓\n\"This is what I want now.\"",
+    "metadata": {
+      "title": "Cursor Context and Rules",
+      "category": "Context and Rules",
+      "source_url": "https://docs.cursor.com/context/rules",
+      "last_updated": "2026-08-30",
+      "filename": "cursorcontext.md"
+    }
+  },
+  {
+    "chunk_id": 43,
+    "text": "---\n\n## 20. Key takeaway\n\nThink of Cursor customization as layers:\n\n```text\nPrompt\n   ↓\n\"This is what I want now.\"\n\nContext\n   ↓\n\"This is the information relevant to the task.\"\n\nRules\n   ↓\n\"These are the instructions I want Agent to follow repeatedly.\"\n\nSkills / Plugins / MCP\n   ↓\n\"These extend what Cursor can do and how it can work.\"\n```\n\nThe goal is not to give the AI as much information as possible.\n\nThe goal is to provide the **right information and instructions at the right time**.",
+    "metadata": {
+      "title": "Cursor Context and Rules",
+      "category": "Context and Rules",
+      "source_url": "https://docs.cursor.com/context/rules",
+      "last_updated": "2026-08-30",
+      "filename": "cursorcontext.md"
+    }
+  },
+  {
+    "chunk_id": 44,
+    "text": "# Cursor Tools, MCP, Models, Privacy & Practical Usage\n\n\n**Category:** Tools / MCP / Models / Privacy\n**Audience:** Beginners, PMs, designers, developers\n**Source:** Official Cursor Documentation\n**Purpose:** Explain the major capabilities surrounding Cursor Agent and the concepts beginners are likely to encounter.\n\n---\n\n## 1. What are Agent tools?\n\nTools are capabilities that Agent can use to interact with the development environment and gather information.\n\nCursor's Agent documentation describes tools including:\n\n* File search\n* File reading\n* File editing\n* Terminal execution\n* Web search\n* Browser interaction\n* Rules\n* Image generation\n* Asking questions\n\nThe important distinction is:",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 45,
+    "text": "The important distinction is:\n\n> **The AI model generates decisions and content; tools allow Agent to interact with the environment.**\n\nFor example, a model may decide:\n\n> \"I need to inspect the authentication code.\"\n\nA file-search or file-reading tool allows Agent to actually retrieve the relevant project information.\n\n---\n\n## 2. File search\n\nAgent can search files and folders in a project.\n\nThis is important because software projects can contain thousands of files.\n\nInstead of reading every file, Agent can search for:\n\n* File names\n* Keywords\n* Code patterns\n* Relevant directories\n\nFor example:\n\n> \"Find where user authentication is implemented.\"\n\nAgent can search the project and identify relevant files.\n\n---\n\n## 3. Reading files",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 46,
+    "text": "Agent can search the project and identify relevant files.\n\n---\n\n## 3. Reading files\n\nAfter finding a relevant file, Agent can read its contents.\n\nThis allows the model to inspect the actual implementation before proposing or making changes.\n\nFor example:\n\n```text\nUser question\n     ↓\nSearch repository\n     ↓\nFind auth files\n     ↓\nRead relevant code\n     ↓\nUnderstand implementation\n     ↓\nSuggest or make changes\n```\n\nThis is an example of tool-assisted reasoning.\n\n---\n\n## 4. Editing files\n\nAgent can edit project files.\n\nFor example:\n\n> \"Add a loading state to the login button.\"\n\nAgent can identify the relevant component and propose or apply changes.\n\nThe user should still inspect the resulting diff.",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 47,
+    "text": "The user should still inspect the resulting diff.\n\nThe ability to edit files is one of the major distinctions between a general question-answering chatbot and an AI coding agent.\n\n---\n\n## 5. Terminal\n\nAgent can execute shell commands through the terminal.\n\nThis allows it to perform tasks such as:\n\n* Running tests\n* Installing dependencies\n* Running development commands\n* Checking build output\n* Executing project scripts\n\nFor example:\n\n> \"Run the tests and tell me why they are failing.\"\n\nAgent can use the terminal to obtain runtime information.\n\nThe exact commands depend on the project and environment.\n\n---\n\n## 6. Why terminal access matters\n\nWithout terminal access, an AI could write code but would have limited ability to verify what actually happens when the code runs.",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 48,
+    "text": "With terminal access, Agent can:\n\n```text\nEdit code\n   ↓\nRun command\n   ↓\nObserve result\n   ↓\nIdentify error\n   ↓\nEdit code\n   ↓\nRun again\n```\n\nThis enables a more iterative development workflow.\n\nHowever, users should understand that executing commands can have consequences. Review what Agent is doing, particularly when commands modify files, install packages, access external services, or perform destructive operations.\n\n---\n\n## 7. Browser tool\n\nCursor's Agent can control a browser.\n\nThe official documentation describes capabilities including:\n\n* Navigating URLs\n* Clicking elements\n* Typing into forms\n* Scrolling\n* Taking screenshots\n* Reading console output\n* Monitoring network traffic\n\nThis can be useful for:",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 49,
+    "text": "This can be useful for:\n\n* Testing web applications\n* Checking UI behavior\n* Auditing accessibility\n* Investigating browser errors\n* Verifying visual changes\n\nFor example:\n\n> \"Open the local application and verify that the checkout form works.\"\n\nAgent can use browser capabilities to inspect the running application.\n\n---\n\n## 8. What is MCP?\n\nMCP stands for **Model Context Protocol**.\n\nCursor's documentation describes MCP as a mechanism that allows Cursor to connect to external tools and data sources.\n\nA simple mental model is:\n\n> **MCP is a bridge between Cursor and external systems.**\n\nWithout an integration, Cursor may only have access to the tools and information already available in its environment.",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 50,
+    "text": "Without an integration, Cursor may only have access to the tools and information already available in its environment.\n\nWith MCP, compatible external systems can expose capabilities or information to Cursor.\n\n---\n\n## 9. Why use MCP?\n\nSuppose a team uses:\n\n* A project management system\n* A database\n* A design tool\n* Documentation\n* Internal services\n\nAn MCP integration can allow Cursor to interact with supported external systems.\n\nThe purpose is not simply \"more AI.\"\n\nThe purpose is:\n\n> **Giving the AI access to useful tools and data that exist outside the immediate coding environment.**\n\n---\n\n## 10. MCP servers\n\nMCP servers expose capabilities through the MCP protocol.\n\nCursor can connect to MCP servers and use the capabilities they provide.",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 51,
+    "text": "Cursor can connect to MCP servers and use the capabilities they provide.\n\nCursor supports MCP configuration through the Cursor environment, including `mcp.json`.\n\nMCP servers can be written in different programming languages and can use supported transport mechanisms.\n\nThe exact configuration depends on the server.\n\n---\n\n## 11. MCP tools and data\n\nAn MCP integration may provide access to external capabilities or information.\n\nFor example, conceptually:\n\n```text\nCursor\n   │\n   ▼\nMCP server\n   │\n   ├── Tool\n   ├── Tool\n   └── Data / resource\n```\n\nThe specific capabilities depend on the MCP server being connected.\n\nTherefore, saying:\n\n> \"MCP lets Cursor do anything.\"\n\nwould be incorrect.\n\nA more accurate statement is:",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 52,
+    "text": "Therefore, saying:\n\n> \"MCP lets Cursor do anything.\"\n\nwould be incorrect.\n\nA more accurate statement is:\n\n> **MCP provides a standardized way for Cursor to connect to external tools and data sources, subject to what the connected server exposes.**\n\n**Source:** Cursor MCP documentation.\n\n---\n\n## 12. Models\n\nCursor supports multiple AI models.\n\nThe model is the underlying AI system used for generation and reasoning.\n\nDifferent models can have different characteristics such as:\n\n* Capability\n* Speed\n* Cost\n* Context handling\n* Availability\n\nCursor's current documentation lists models from multiple providers as well as Cursor's own model offerings.\n\nModel availability, pricing, and plans can change over time.",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 53,
+    "text": "Model availability, pricing, and plans can change over time.\n\nTherefore, an assistant using this document as a knowledge base should treat model names and pricing as **time-sensitive information**.\n\n**Source:** Cursor Models & Pricing documentation.\n\n---\n\n## 13. Model selection\n\nA beginner might ask:\n\n> \"Which model is best?\"\n\nThat question is not purely factual because \"best\" depends on the user's requirements.\n\nA facts-only assistant should instead explain documented characteristics.\n\nFor example:\n\n> \"Cursor supports multiple models. Model availability and pricing are documented on Cursor's Models & Pricing page.\"\n\nIt should avoid making unsupported recommendations such as:\n\n> \"Model X is always the best.\"\n\n---\n\n## 14. Pricing\n\nCursor has different plans and usage structures.",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 54,
+    "text": "> \"Model X is always the best.\"\n\n---\n\n## 14. Pricing\n\nCursor has different plans and usage structures.\n\nThe current official pricing documentation describes multiple plans and separate usage pools.\n\nBecause pricing and included usage can change, any answer about current prices should reference the current official pricing documentation rather than relying on a static knowledge base.\n\nFor an RAG assistant, this is a good example of **source freshness**.\n\nA stored document may say:\n\n> \"Plan X costs Y.\"\n\nBut that fact may become outdated.\n\nTherefore:\n\n> **Time-sensitive facts should include a source date and should be periodically refreshed.**\n\n---\n\n## 15. Background / Cloud Agents\n\nCursor also provides cloud/background agent functionality.",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 55,
+    "text": "---\n\n## 15. Background / Cloud Agents\n\nCursor also provides cloud/background agent functionality.\n\nThe basic concept is that some agent work can happen outside the immediate interactive editor workflow.\n\nThis can be useful for tasks that users want agents to work on without requiring the user to continuously interact with the editor.\n\nAvailability and exact capabilities can depend on the current Cursor product and plan.\n\nFor a beginner, the key distinction is:\n\n> **Interactive Agent works directly in your development workflow, while background/cloud-oriented agents are designed to perform supported work asynchronously or remotely.**\n\n---\n\n## 16. Privacy",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 56,
+    "text": "---\n\n## 16. Privacy\n\nPrivacy is an important consideration when using AI coding tools because the system may process information related to software projects.\n\nCursor provides official documentation describing its privacy and data-handling practices.\n\nA user should consult the current official privacy documentation for precise details about:\n\n* Data handling\n* Privacy Mode\n* Retention\n* Model providers\n* Enterprise controls\n* Regional/data-residency options\n* Other privacy-related settings\n\nDo not make assumptions about privacy based solely on how the editor appears to work.\n\n---\n\n## 17. Privacy questions require careful answers\n\nSuppose a user asks:\n\n> \"Does Cursor send my code to an AI model?\"",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 57,
+    "text": "## 17. Privacy questions require careful answers\n\nSuppose a user asks:\n\n> \"Does Cursor send my code to an AI model?\"\n\nA responsible answer should not make an absolute claim without checking the relevant current privacy documentation.\n\nThe assistant should distinguish between:\n\n* What Cursor officially documents.\n* What depends on the selected model or feature.\n* What depends on account settings.\n* What depends on the user's plan or organization.\n\nThis is an important example of why source-grounded answers are valuable.\n\n---\n\n## 18. Security\n\nAI coding agents can access project files and, depending on configuration and tools, execute commands or interact with external systems.\n\nTherefore users should understand the scope of permissions available to the agent.",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 58,
+    "text": "Therefore users should understand the scope of permissions available to the agent.\n\nImportant principles include:\n\n* Review changes.\n* Be cautious with commands.\n* Avoid exposing secrets unnecessarily.\n* Understand which external tools are connected.\n* Review MCP configurations.\n* Follow organizational security policies.\n\nThese are practical precautions and should not be confused with specific claims about Cursor's security architecture.\n\n---\n\n## 19. Cursor as an ecosystem\n\nA beginner may initially think:\n\n> \"Cursor = AI autocomplete.\"\n\nThe current Cursor product is broader.\n\nA more complete conceptual model is:",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 59,
+    "text": "> \"Cursor = AI autocomplete.\"\n\nThe current Cursor product is broader.\n\nA more complete conceptual model is:\n\n```text\n                 CURSOR\n                    │\n       ┌────────────┼────────────┐\n       │            │            │\n      Editor       Agent       Models\n       │            │\n       │       ┌────┼─────┐\n       │       │    │     │\n       │      Tools Rules MCP\n       │       │\n       │   ┌───┼───────────┐\n       │   │   │           │\n       │ Files Terminal  Browser\n       │\n       └──────── Context ─────────┘\n```\n\nThis explains why Cursor can function as more than an autocomplete tool.\n\n---\n\n## 20. A practical workflow using tools\n\nSuppose a user says:\n\n> \"The checkout page is broken.\"\n\nA possible Agent workflow could be:\n\n### Step 1 — Search",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 60,
+    "text": "Suppose a user says:\n\n> \"The checkout page is broken.\"\n\nA possible Agent workflow could be:\n\n### Step 1 — Search\n\nFind the checkout-related files.\n\n### Step 2 — Read\n\nInspect the relevant implementation.\n\n### Step 3 — Run\n\nStart or inspect the application and reproduce the issue.\n\n### Step 4 — Investigate\n\nInspect errors, logs, or browser behavior.\n\n### Step 5 — Edit\n\nMake a proposed fix.\n\n### Step 6 — Verify\n\nRun tests or other project checks.\n\n### Step 7 — Review\n\nInspect the diff and confirm the change.\n\nThis demonstrates the central value of tools:\n\n> **Tools allow the agent to interact with reality rather than relying entirely on generated text.**\n\n---\n\n## 21. What Cursor can and cannot be assumed to do\n\n### Supported/documented capabilities",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 61,
+    "text": "---\n\n## 21. What Cursor can and cannot be assumed to do\n\n### Supported/documented capabilities\n\nCursor can provide AI-assisted development workflows involving:\n\n* Code understanding\n* Code search\n* File editing\n* Agentic coding\n* Terminal interaction\n* Browser interaction\n* Planning\n* Debugging\n* Rules\n* MCP integrations\n* Multiple models\n\n### Things you should not assume\n\nDo not assume that Cursor:\n\n* Always produces correct code.\n* Understands every part of a project automatically.\n* Can access every external system.\n* Can safely execute every command.\n* Can guarantee that an application works.\n* Automatically knows proprietary company information.\n* Can perform an action simply because the user asks for it.",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 62,
+    "text": "The available capabilities depend on the tools, configuration, project, permissions, integrations, and current product functionality.\n\n---\n\n## 22. Troubleshooting mindset\n\nWhen something does not work, avoid assuming:\n\n> \"The AI is broken.\"\n\nInstead identify where the workflow failed.\n\nPossible causes include:\n\n1. The AI misunderstood the request.\n2. The relevant context was missing.\n3. The wrong files were identified.\n4. A tool failed.\n5. The code contained an existing problem.\n6. The command produced an error.\n7. The environment was configured differently than expected.\n8. The feature or integration is unavailable in the current setup.\n\nA useful debugging question is:\n\n> **\"What evidence do we have about what actually happened?\"**",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 63,
+    "text": "A useful debugging question is:\n\n> **\"What evidence do we have about what actually happened?\"**\n\nThis encourages users to inspect logs, diffs, tool output, and application behavior rather than guessing.\n\n---\n\n## 23. Key terminology\n\n**Tool:** A capability Agent can invoke to interact with files, terminals, browsers, or other systems.\n\n**MCP:** Model Context Protocol, a protocol that allows Cursor to connect to external tools and data sources.\n\n**MCP server:** A service that exposes capabilities through MCP.\n\n**Model:** The AI model used to generate responses and perform reasoning.\n\n**Terminal:** A command-line environment that Agent can use for supported tasks.\n\n**Browser:** A tool that allows Agent to interact with web pages and inspect browser behavior.",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  },
+  {
+    "chunk_id": 64,
+    "text": "**Browser:** A tool that allows Agent to interact with web pages and inspect browser behavior.\n\n**Privacy Mode:** A Cursor privacy-related setting documented by Cursor.\n\n**Background Agent:** A workflow for supported agent work that can run outside the immediate interactive editor session.\n\n---\n\n## 24. Key takeaway\n\nCursor becomes much more powerful when its AI is connected to tools.\n\nThe basic progression is:\n\n> **Model → understands and generates**\n\n> **Context → provides information**\n\n> **Tools → allow interaction**\n\n> **Rules → provide persistent instructions**\n\n> **MCP → connects external tools and data**\n\nTogether, these components allow Cursor to move from simply generating code toward an agentic development workflow.",
+    "metadata": {
+      "title": "Cursor Tools and Model Context Protocol",
+      "document_id": "CUR-004",
+      "category": "Tools and MCP",
+      "source_url": "https://docs.cursor.com/context/model-context-protocol",
+      "last_updated": "2026-08-30",
+      "filename": "cursortools.md"
+    }
+  }
+]

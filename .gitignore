@@ -24,7 +24,6 @@ ENV/
 # RAG generated data
 # ==============================
 
-vector_store/
 chroma_db/
 chroma_explicit_test/
 
