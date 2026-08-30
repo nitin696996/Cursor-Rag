@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cursor Facts</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect fill='%23b44528' width='16' height='16'/></svg>" />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="mast">
+      <div class="mast-mark">
+        <p class="wordmark">Cursor Facts</p>
+        <p class="mast-sub">Local desk for the Cursor documentation you ingested.</p>
+      </div>
+      <dl class="mast-meta" id="corpus-meta">
+        <div>
+          <dt>Passages</dt>
+          <dd id="meta-passages">-</dd>
+        </div>
+        <div>
+          <dt>Briefs</dt>
+          <dd id="meta-briefs">-</dd>
+        </div>
+      </dl>
+    </header>
+
+    <main class="desk">
+      <aside class="shelf" aria-label="Ingested briefs">
+        <p class="shelf-kicker">On the shelf</p>
+        <ul class="briefs" id="briefs"></ul>
+        <p class="shelf-note">
+          Answers stay inside these four briefs. If a fact is not in them, the desk says so.
+        </p>
+      </aside>
+
+      <section class="reading" aria-live="polite">
+        <div id="thread" class="thread">
+          <div class="open" id="empty-state">
+            <h1>Ask from the index you built.</h1>
+            <p>
+              Retrieval runs against your FAISS store. The model may only use what came back.
+            </p>
+            <ul class="starters" id="starters">
+              <li>
+                <button type="button" data-q="What is Cursor, and who is it for?">
+                  What is Cursor, and who is it for?
+                </button>
+              </li>
+              <li>
+                <button type="button" data-q="How does the Cursor agent work?">
+                  How does the Cursor agent work?
+                </button>
+              </li>
+              <li>
+                <button type="button" data-q="What are Cursor rules, and when should I use them?">
+                  What are Cursor rules?
+                </button>
+              </li>
+              <li>
+                <button type="button" data-q="What is MCP in Cursor, and why does it matter?">
+                  What is MCP in Cursor?
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <form class="composer" id="ask-form">
+          <label for="question">Question</label>
+          <textarea
+            id="question"
+            name="question"
+            rows="3"
+            required
+            maxlength="4000"
+            placeholder="A concrete question about Cursor."
+          ></textarea>
+          <p class="form-error" id="form-error" hidden></p>
+          <div class="composer-row">
+            <button type="submit" class="ask" id="ask-btn">Ask</button>
+            <button type="button" class="ghost" id="clear-btn">Clear thread</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
