@@ -1,4 +1,4 @@
-# Cursor Knowledge Assistant
+# Cursor Knowledge Assistant- https://cursor-rag.onrender.com/
 
 A Retrieval-Augmented Generation (RAG) application that allows users to ask questions about Cursor and receive answers grounded in a curated knowledge base.
 
